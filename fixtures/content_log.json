@@ -1,0 +1,638 @@
+[
+  {
+    "id": "pingdesk-w01",
+    "url": "https://pingdesk.example/blog/missed-call-cost",
+    "keyword": "cost of a missed call",
+    "title": "The Real Cost of a Missed Call for a Small Service Business",
+    "format": "blog",
+    "platform": "web",
+    "site": "pingdesk",
+    "persona": "Overwhelmed Operator",
+    "angle": "curiosity_gap",
+    "word_count": 1400,
+    "four_us_score": 14,
+    "published_at": "2026-01-06T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-02-05T09:00:00+00:00",
+      "gsc": { "position": 3.2, "ctr": 0.071, "impressions": 5200, "clicks": 369 },
+      "ga4": { "sessions": 410, "avg_session_duration": 142 }
+    },
+    "quality_retro": {
+      "overall_score": 88,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.9 },
+        "answer_first": { "score": 0.85 },
+        "short_sentences": { "score": 0.8 }
+      }
+    }
+  },
+  {
+    "id": "pingdesk-w02",
+    "url": "https://pingdesk.example/blog/voicemail-dead",
+    "keyword": "is voicemail dead",
+    "title": "Why Customers Hang Up Instead of Leaving a Voicemail",
+    "format": "blog",
+    "platform": "web",
+    "site": "pingdesk",
+    "persona": "Overwhelmed Operator",
+    "angle": "curiosity_gap",
+    "word_count": 1320,
+    "four_us_score": 14,
+    "published_at": "2026-01-13T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-02-12T09:00:00+00:00",
+      "gsc": { "position": 2.8, "ctr": 0.067, "impressions": 6100, "clicks": 409 },
+      "ga4": { "sessions": 540, "avg_session_duration": 138 }
+    },
+    "quality_retro": {
+      "overall_score": 90,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.95 },
+        "answer_first": { "score": 0.9 },
+        "short_sentences": { "score": 0.85 }
+      }
+    }
+  },
+  {
+    "id": "pingdesk-w03",
+    "url": "https://pingdesk.example/blog/call-script-templates",
+    "keyword": "call script templates",
+    "title": "Five Call Scripts That Don't Sound Like a Robot",
+    "format": "blog",
+    "platform": "web",
+    "site": "pingdesk",
+    "persona": "Overwhelmed Operator",
+    "angle": "curiosity_gap",
+    "word_count": 1250,
+    "four_us_score": 14,
+    "published_at": "2026-01-20T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-02-19T09:00:00+00:00",
+      "gsc": { "position": 3.0, "ctr": 0.062, "impressions": 5800, "clicks": 360 },
+      "ga4": { "sessions": 470, "avg_session_duration": 131 }
+    },
+    "quality_retro": {
+      "overall_score": 89,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.92 },
+        "answer_first": { "score": 0.88 },
+        "short_sentences": { "score": 0.84 }
+      }
+    }
+  },
+  {
+    "id": "pingdesk-w04",
+    "url": "https://pingdesk.example/blog/local-trust",
+    "keyword": "local business trust signals",
+    "title": "Why a Local Number Still Builds More Trust in 2026",
+    "format": "blog",
+    "platform": "web",
+    "site": "pingdesk",
+    "persona": "Overwhelmed Operator",
+    "angle": "curiosity_gap",
+    "word_count": 1450,
+    "four_us_score": 13,
+    "published_at": "2026-01-27T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-02-26T09:00:00+00:00",
+      "gsc": { "position": 3.6, "ctr": 0.058, "impressions": 4400, "clicks": 255 },
+      "ga4": { "sessions": 330, "avg_session_duration": 126 }
+    },
+    "quality_retro": {
+      "overall_score": 86,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.88 },
+        "answer_first": { "score": 0.82 },
+        "short_sentences": { "score": 0.8 }
+      }
+    }
+  },
+  {
+    "id": "pingdesk-w05",
+    "url": "https://pingdesk.example/blog/first-call-resolution",
+    "keyword": "first call resolution",
+    "title": "Why First-Call Resolution Beats Callback Speed",
+    "format": "blog",
+    "platform": "web",
+    "site": "pingdesk",
+    "persona": "Overwhelmed Operator",
+    "angle": "curiosity_gap",
+    "word_count": 1420,
+    "four_us_score": 14,
+    "published_at": "2026-02-03T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-03-05T09:00:00+00:00",
+      "gsc": { "position": 3.3, "ctr": 0.06, "impressions": 4600, "clicks": 276 },
+      "ga4": { "sessions": 340, "avg_session_duration": 129 }
+    },
+    "quality_retro": {
+      "overall_score": 87,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.89 },
+        "answer_first": { "score": 0.86 },
+        "short_sentences": { "score": 0.82 }
+      }
+    }
+  },
+  {
+    "id": "pingdesk-a06",
+    "url": "https://pingdesk.example/blog/after-hours-calls",
+    "keyword": "after hours answering",
+    "title": "What Happens to After-Hours Calls When Nobody Picks Up",
+    "format": "blog",
+    "platform": "web",
+    "site": "pingdesk",
+    "persona": "Overwhelmed Operator",
+    "angle": "how_to",
+    "word_count": 1280,
+    "four_us_score": 12,
+    "published_at": "2026-01-08T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-02-07T09:00:00+00:00",
+      "gsc": { "position": 6.4, "ctr": 0.038, "impressions": 3100, "clicks": 118 },
+      "ga4": { "sessions": 180, "avg_session_duration": 96 }
+    },
+    "quality_retro": {
+      "overall_score": 76,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.68 },
+        "answer_first": { "score": 0.72 },
+        "short_sentences": { "score": 0.74 }
+      }
+    }
+  },
+  {
+    "id": "pingdesk-l07",
+    "url": "https://pingdesk.example/blog/answering-service-vs-app",
+    "keyword": "answering service vs app",
+    "title": "Answering Service vs App: Which One Saves Time",
+    "format": "blog",
+    "platform": "web",
+    "site": "pingdesk",
+    "persona": "Budget-Conscious Founder",
+    "angle": "comparison",
+    "word_count": 720,
+    "four_us_score": 9,
+    "published_at": "2026-01-08T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-02-07T09:00:00+00:00",
+      "gsc": { "position": 12.4, "ctr": 0.019, "impressions": 2200, "clicks": 42 },
+      "ga4": { "sessions": 70, "avg_session_duration": 51 }
+    },
+    "quality_retro": {
+      "overall_score": 64,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.5 },
+        "answer_first": { "score": 0.55 },
+        "short_sentences": { "score": 0.6 }
+      }
+    }
+  },
+  {
+    "id": "pingdesk-l08",
+    "url": "https://pingdesk.example/blog/cheap-receptionist-myth",
+    "keyword": "cheap virtual receptionist",
+    "title": "The Cheap Virtual Receptionist Myth",
+    "format": "blog",
+    "platform": "web",
+    "site": "pingdesk",
+    "persona": "Budget-Conscious Founder",
+    "angle": "contrarian",
+    "word_count": 680,
+    "four_us_score": 8,
+    "published_at": "2026-01-15T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-02-14T09:00:00+00:00",
+      "gsc": { "position": 16.0, "ctr": 0.013, "impressions": 900, "clicks": 12 },
+      "ga4": { "sessions": 30, "avg_session_duration": 39 }
+    },
+    "quality_retro": {
+      "overall_score": 60,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.44 },
+        "answer_first": { "score": 0.5 },
+        "short_sentences": { "score": 0.56 }
+      }
+    }
+  },
+  {
+    "id": "pingdesk-l09",
+    "url": "https://pingdesk.example/blog/integration-list",
+    "keyword": "crm integrations list",
+    "title": "Every CRM Worth Connecting to Your Phone Line",
+    "format": "blog",
+    "platform": "web",
+    "site": "pingdesk",
+    "persona": "Budget-Conscious Founder",
+    "angle": "comparison",
+    "word_count": 700,
+    "four_us_score": 8,
+    "published_at": "2026-01-22T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-02-21T09:00:00+00:00",
+      "gsc": { "position": 14.5, "ctr": 0.015, "impressions": 1200, "clicks": 18 },
+      "ga4": { "sessions": 40, "avg_session_duration": 42 }
+    },
+    "quality_retro": {
+      "overall_score": 61,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.48 },
+        "answer_first": { "score": 0.52 },
+        "short_sentences": { "score": 0.58 }
+      }
+    }
+  },
+  {
+    "id": "pingdesk-l10",
+    "url": "https://pingdesk.example/blog/discount-objection",
+    "keyword": "handling discount objections",
+    "title": "Handling the Can-You-Discount-It Objection on a Call",
+    "format": "blog",
+    "platform": "web",
+    "site": "pingdesk",
+    "persona": "Budget-Conscious Founder",
+    "angle": "contrarian",
+    "word_count": 760,
+    "four_us_score": 9,
+    "published_at": "2026-01-29T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-02-28T09:00:00+00:00",
+      "gsc": { "position": 13.7, "ctr": 0.016, "impressions": 1300, "clicks": 21 },
+      "ga4": { "sessions": 44, "avg_session_duration": 46 }
+    },
+    "quality_retro": {
+      "overall_score": 62,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.47 },
+        "answer_first": { "score": 0.52 },
+        "short_sentences": { "score": 0.58 }
+      }
+    }
+  },
+  {
+    "id": "pingdesk-m11",
+    "url": "https://pingdesk.example/blog/spam-call-filter",
+    "keyword": "spam call filtering",
+    "title": "Filtering Spam Calls Without Blocking Real Customers",
+    "format": "blog",
+    "platform": "web",
+    "site": "pingdesk",
+    "persona": "Budget-Conscious Founder",
+    "angle": "how_to",
+    "word_count": 740,
+    "four_us_score": 10,
+    "published_at": "2026-02-05T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-03-07T09:00:00+00:00",
+      "gsc": { "position": 8.8, "ctr": 0.028, "impressions": 2000, "clicks": 56 },
+      "ga4": { "sessions": 90, "avg_session_duration": 67 }
+    },
+    "quality_retro": {
+      "overall_score": 69,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.56 },
+        "answer_first": { "score": 0.6 },
+        "short_sentences": { "score": 0.66 }
+      }
+    }
+  },
+  {
+    "id": "pingdesk-m12",
+    "url": "https://pingdesk.example/blog/text-back-feature",
+    "keyword": "missed call text back",
+    "title": "The Missed-Call Text-Back That Recovers Lost Leads",
+    "format": "blog",
+    "platform": "web",
+    "site": "pingdesk",
+    "persona": "Budget-Conscious Founder",
+    "angle": "data_led",
+    "word_count": 780,
+    "four_us_score": 11,
+    "published_at": "2026-02-12T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-03-14T09:00:00+00:00",
+      "gsc": { "position": 7.1, "ctr": 0.032, "impressions": 2400, "clicks": 77 },
+      "ga4": { "sessions": 120, "avg_session_duration": 81 }
+    },
+    "quality_retro": {
+      "overall_score": 72,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.62 },
+        "answer_first": { "score": 0.66 },
+        "short_sentences": { "score": 0.7 }
+      }
+    }
+  },
+  {
+    "id": "product_b-w13",
+    "url": "https://demo-client.example/blog/quote-follow-up",
+    "keyword": "quote follow up automation",
+    "title": "The Follow-Up Window That Wins the Quote",
+    "format": "blog",
+    "platform": "web",
+    "site": "product_b",
+    "persona": "Field Service Owner",
+    "angle": "data_led",
+    "word_count": 1480,
+    "four_us_score": 15,
+    "published_at": "2026-01-06T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-02-05T09:00:00+00:00",
+      "gsc": { "position": 2.5, "ctr": 0.07, "impressions": 4900, "clicks": 343 },
+      "ga4": { "sessions": 430, "avg_session_duration": 152 }
+    },
+    "quality_retro": {
+      "overall_score": 91,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.94 },
+        "answer_first": { "score": 0.9 },
+        "short_sentences": { "score": 0.86 }
+      }
+    }
+  },
+  {
+    "id": "product_b-w14",
+    "url": "https://demo-client.example/blog/dispatch-delays",
+    "keyword": "dispatch delays cost",
+    "title": "What a 20-Minute Dispatch Delay Costs Over a Year",
+    "format": "blog",
+    "platform": "web",
+    "site": "product_b",
+    "persona": "Field Service Owner",
+    "angle": "data_led",
+    "word_count": 1500,
+    "four_us_score": 14,
+    "published_at": "2026-01-13T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-02-12T09:00:00+00:00",
+      "gsc": { "position": 3.4, "ctr": 0.063, "impressions": 4100, "clicks": 258 },
+      "ga4": { "sessions": 320, "avg_session_duration": 141 }
+    },
+    "quality_retro": {
+      "overall_score": 87,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.9 },
+        "answer_first": { "score": 0.85 },
+        "short_sentences": { "score": 0.82 }
+      }
+    }
+  },
+  {
+    "id": "product_b-w15",
+    "url": "https://demo-client.example/blog/route-optimization",
+    "keyword": "route optimization roi",
+    "title": "The ROI Math Behind Route Optimization",
+    "format": "blog",
+    "platform": "web",
+    "site": "product_b",
+    "persona": "Field Service Owner",
+    "angle": "data_led",
+    "word_count": 1510,
+    "four_us_score": 14,
+    "published_at": "2026-01-20T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-02-19T09:00:00+00:00",
+      "gsc": { "position": 3.1, "ctr": 0.061, "impressions": 4300, "clicks": 262 },
+      "ga4": { "sessions": 350, "avg_session_duration": 147 }
+    },
+    "quality_retro": {
+      "overall_score": 88,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.91 },
+        "answer_first": { "score": 0.87 },
+        "short_sentences": { "score": 0.83 }
+      }
+    }
+  },
+  {
+    "id": "product_b-w16",
+    "url": "https://demo-client.example/blog/seasonal-demand",
+    "keyword": "seasonal demand forecasting",
+    "title": "Forecasting the Seasonal Demand Spike Before It Hits",
+    "format": "blog",
+    "platform": "web",
+    "site": "product_b",
+    "persona": "Field Service Owner",
+    "angle": "data_led",
+    "word_count": 1460,
+    "four_us_score": 14,
+    "published_at": "2026-01-27T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-02-26T09:00:00+00:00",
+      "gsc": { "position": 4.0, "ctr": 0.057, "impressions": 3800, "clicks": 217 },
+      "ga4": { "sessions": 280, "avg_session_duration": 124 }
+    },
+    "quality_retro": {
+      "overall_score": 85,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.88 },
+        "answer_first": { "score": 0.84 },
+        "short_sentences": { "score": 0.8 }
+      }
+    }
+  },
+  {
+    "id": "product_b-a17",
+    "url": "https://demo-client.example/blog/tech-shortage",
+    "keyword": "skilled tech shortage",
+    "title": "Hiring When Every Skilled Tech Is Already Booked",
+    "format": "blog",
+    "platform": "web",
+    "site": "product_b",
+    "persona": "Generalist Marketer",
+    "angle": "how_to",
+    "word_count": 950,
+    "four_us_score": 10,
+    "published_at": "2026-01-08T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-02-07T09:00:00+00:00",
+      "gsc": { "position": 7.0, "ctr": 0.035, "impressions": 1900, "clicks": 67 },
+      "ga4": { "sessions": 110, "avg_session_duration": 88 }
+    },
+    "quality_retro": {
+      "overall_score": 73,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.64 },
+        "answer_first": { "score": 0.68 },
+        "short_sentences": { "score": 0.7 }
+      }
+    }
+  },
+  {
+    "id": "product_b-l18",
+    "url": "https://demo-client.example/blog/review-velocity",
+    "keyword": "review velocity local",
+    "title": "The Review Velocity That Moves the Local Pack",
+    "format": "blog",
+    "platform": "web",
+    "site": "product_b",
+    "persona": "Generalist Marketer",
+    "angle": "how_to",
+    "word_count": 760,
+    "four_us_score": 9,
+    "published_at": "2026-01-15T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-02-14T09:00:00+00:00",
+      "gsc": { "position": 12.8, "ctr": 0.018, "impressions": 1500, "clicks": 27 },
+      "ga4": { "sessions": 48, "avg_session_duration": 53 }
+    },
+    "quality_retro": {
+      "overall_score": 65,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.5 },
+        "answer_first": { "score": 0.54 },
+        "short_sentences": { "score": 0.6 }
+      }
+    }
+  },
+  {
+    "id": "product_b-l19",
+    "url": "https://demo-client.example/blog/proposal-templates",
+    "keyword": "proposal templates service",
+    "title": "Proposal Templates That Close in Under a Week",
+    "format": "blog",
+    "platform": "web",
+    "site": "product_b",
+    "persona": "Generalist Marketer",
+    "angle": "comparison",
+    "word_count": 740,
+    "four_us_score": 8,
+    "published_at": "2026-01-22T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-02-21T09:00:00+00:00",
+      "gsc": { "position": 16.2, "ctr": 0.013, "impressions": 1100, "clicks": 14 },
+      "ga4": { "sessions": 35, "avg_session_duration": 44 }
+    },
+    "quality_retro": {
+      "overall_score": 59,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.44 },
+        "answer_first": { "score": 0.5 },
+        "short_sentences": { "score": 0.56 }
+      }
+    }
+  },
+  {
+    "id": "product_b-l20",
+    "url": "https://demo-client.example/blog/churn-signals",
+    "keyword": "customer churn signals",
+    "title": "The Early Churn Signals Service Businesses Miss",
+    "format": "blog",
+    "platform": "web",
+    "site": "product_b",
+    "persona": "Generalist Marketer",
+    "angle": "how_to",
+    "word_count": 720,
+    "four_us_score": 9,
+    "published_at": "2026-01-29T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-02-28T09:00:00+00:00",
+      "gsc": { "position": 11.0, "ctr": 0.02, "impressions": 1800, "clicks": 36 },
+      "ga4": { "sessions": 60, "avg_session_duration": 49 }
+    },
+    "quality_retro": {
+      "overall_score": 67,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.55 },
+        "answer_first": { "score": 0.6 },
+        "short_sentences": { "score": 0.64 }
+      }
+    }
+  },
+  {
+    "id": "pingdesk-w21",
+    "url": "https://pingdesk.example/blog/holiday-coverage",
+    "keyword": "holiday call coverage",
+    "title": "Covering the Phones Over a Long Holiday Weekend",
+    "format": "blog",
+    "platform": "web",
+    "site": "pingdesk",
+    "persona": "Overwhelmed Operator",
+    "angle": "curiosity_gap",
+    "word_count": 1380,
+    "four_us_score": 13,
+    "published_at": "2026-02-10T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-03-12T09:00:00+00:00",
+      "gsc": { "position": 3.8, "ctr": 0.059, "impressions": 4000, "clicks": 236 },
+      "ga4": { "sessions": 290, "avg_session_duration": 127 }
+    },
+    "quality_retro": {
+      "overall_score": 84,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.82 },
+        "answer_first": { "score": 0.8 },
+        "short_sentences": { "score": 0.78 }
+      }
+    }
+  },
+  {
+    "id": "product_b-w22",
+    "url": "https://demo-client.example/blog/capacity-planning",
+    "keyword": "service capacity planning",
+    "title": "Capacity Planning When Every Truck Is Already Out",
+    "format": "blog",
+    "platform": "web",
+    "site": "product_b",
+    "persona": "Field Service Owner",
+    "angle": "data_led",
+    "word_count": 1490,
+    "four_us_score": 14,
+    "published_at": "2026-02-03T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-03-05T09:00:00+00:00",
+      "gsc": { "position": 3.5, "ctr": 0.06, "impressions": 4200, "clicks": 252 },
+      "ga4": { "sessions": 300, "avg_session_duration": 133 }
+    },
+    "quality_retro": {
+      "overall_score": 86,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.89 },
+        "answer_first": { "score": 0.85 },
+        "short_sentences": { "score": 0.81 }
+      }
+    }
+  },
+  {
+    "id": "pingdesk-a23",
+    "url": "https://pingdesk.example/blog/peak-season-staffing",
+    "keyword": "seasonal staffing calls",
+    "title": "Handling the Call Surge During Your Busy Season",
+    "format": "blog",
+    "platform": "web",
+    "site": "pingdesk",
+    "persona": "Overwhelmed Operator",
+    "angle": "how_to",
+    "word_count": 1300,
+    "four_us_score": 12,
+    "published_at": "2026-02-17T09:00:00+00:00",
+    "performance_30d": {
+      "checked_at": "2026-03-19T09:00:00+00:00",
+      "gsc": { "position": 6.0, "ctr": 0.04, "impressions": 3600, "clicks": 144 },
+      "ga4": { "sessions": 200, "avg_session_duration": 98 }
+    },
+    "quality_retro": {
+      "overall_score": 78,
+      "rule_scores": {
+        "specific_numbers": { "score": 0.7 },
+        "answer_first": { "score": 0.74 },
+        "short_sentences": { "score": 0.76 }
+      }
+    }
+  },
+  {
+    "id": "pingdesk-pending24",
+    "url": "https://pingdesk.example/blog/pending-piece",
+    "keyword": "call analytics dashboard",
+    "title": "Reading Your Call Analytics Dashboard the Right Way",
+    "format": "blog",
+    "platform": "web",
+    "site": "pingdesk",
+    "persona": "Generalist Marketer",
+    "angle": "how_to",
+    "word_count": 1150,
+    "four_us_score": 12,
+    "published_at": "2026-03-05T09:00:00+00:00",
+    "performance_30d": null
+  }
+]

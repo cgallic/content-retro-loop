@@ -1,0 +1,6 @@
+# The fixture / dry-run path runs on the Python standard library alone (3.10+).
+# Nothing below is required to run the loop or the dashboard.
+
+# Optional: a more precise p-value and t critical value. The loop ships a
+# pure-python fallback, so this is purely a nicety.
+# scipy>=1.11.0

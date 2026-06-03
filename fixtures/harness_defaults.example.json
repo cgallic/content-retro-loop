@@ -1,0 +1,88 @@
+{
+  "generated_at": "2026-03-10T09:00:00+00:00",
+  "note": "demo data — sample learned-defaults output from the content retro loop",
+  "counts": {
+    "total": 24,
+    "measured": 23,
+    "winners": 11
+  },
+  "thresholds": {
+    "min_n": 5,
+    "min_group_n": 3,
+    "min_delta_pct": 15.0,
+    "p_value": 0.05,
+    "drift_max_pct": 20.0
+  },
+  "patterns": {
+    "best_persona_by_site": {
+      "pingdesk": {
+        "persona": "Overwhelmed Operator",
+        "runner_up": "Budget-Conscious Founder",
+        "avg_metric": 0.0809,
+        "delta_pct": 229.2,
+        "n": 8,
+        "p_value": 0.0001,
+        "ci_low": 156.5,
+        "ci_high": 301.9,
+        "seasonal_flag": false
+      },
+      "product_b": {
+        "persona": "Field Service Owner",
+        "runner_up": "Generalist Marketer",
+        "avg_metric": 0.0912,
+        "delta_pct": 248.8,
+        "n": 5,
+        "p_value": 0.0003,
+        "ci_low": 173.1,
+        "ci_high": 324.5,
+        "seasonal_flag": false
+      }
+    },
+    "best_word_count": {
+      "bucket": "mid",
+      "runner_up": "short",
+      "avg_metric": 0.082,
+      "delta_pct": 257.1,
+      "n": 14,
+      "p_value": 0.0001,
+      "ci_low": 203.2,
+      "ci_high": 311.0,
+      "seasonal_flag": false
+    },
+    "best_publish_day": {
+      "day": "Tuesday",
+      "runner_up": "Thursday",
+      "avg_metric": 0.0877,
+      "delta_pct": 219.4,
+      "n": 12,
+      "p_value": 0.0001,
+      "ci_low": 177.7,
+      "ci_high": 261.2,
+      "seasonal_flag": false
+    }
+  },
+  "drift_alerts": [],
+  "quality_rule_correlations": {
+    "specific_numbers": {
+      "winner_avg": 0.898,
+      "loser_avg": 0.548,
+      "delta_pct": 63.8,
+      "n_winners": 11,
+      "n_losers": 12
+    },
+    "answer_first": {
+      "winner_avg": 0.856,
+      "loser_avg": 0.594,
+      "delta_pct": 44.1,
+      "n_winners": 11,
+      "n_losers": 12
+    },
+    "short_sentences": {
+      "winner_avg": 0.819,
+      "loser_avg": 0.64,
+      "delta_pct": 28.0,
+      "n_winners": 11,
+      "n_losers": 12
+    }
+  }
+}

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Content Retro Loop — Dashboard (demo data)</title>
+<style>
+  :root {
+    --bg: #0f1320;
+    --panel: #1a2032;
+    --panel-2: #222a40;
+    --ink: #e7ecf5;
+    --muted: #93a0bd;
+    --win: #38d39f;
+    --avg: #f4c04e;
+    --lose: #ef6b6b;
+    --accent: #6aa6ff;
+    --line: #2c3450;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    padding: 28px;
+  }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  h2 { font-size: 16px; margin: 0 0 14px; color: var(--ink); }
+  .sub { color: var(--muted); margin: 0 0 24px; font-size: 13px; }
+  .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+  .panel {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 12px; padding: 18px;
+  }
+  .kpis { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 22px; }
+  .kpi {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 12px; padding: 14px 18px; min-width: 120px;
+  }
+  .kpi .n { font-size: 26px; font-weight: 700; }
+  .kpi .l { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+  .kpi.win .n { color: var(--win); }
+  .kpi.avg .n { color: var(--avg); }
+  .kpi.lose .n { color: var(--lose); }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: .03em; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; }
+  .badge.win { background: rgba(56,211,159,.16); color: var(--win); }
+  .badge.avg { background: rgba(244,192,78,.16); color: var(--avg); }
+  .badge.lose { background: rgba(239,107,107,.16); color: var(--lose); }
+  .default-row { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .default-row:last-child { border-bottom: none; }
+  .default-row .k { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .03em; }
+  .default-row .v { font-size: 18px; font-weight: 700; color: var(--accent); margin: 2px 0; }
+  .stat { color: var(--muted); font-size: 12px; }
+  .stat b { color: var(--ink); font-weight: 600; }
+  .warn {
+    background: rgba(244,192,78,.1); border: 1px solid rgba(244,192,78,.35);
+    color: var(--avg); border-radius: 8px; padding: 10px 12px; margin: 6px 0; font-size: 13px;
+  }
+  .warn.drift { background: rgba(239,107,107,.1); border-color: rgba(239,107,107,.4); color: var(--lose); }
+  .ok { color: var(--win); font-size: 13px; }
+  .flag { font-size: 11px; font-weight: 700; margin-left: 6px; }
+  .flag.seasonal { color: var(--avg); }
+  .flag.drift { color: var(--lose); }
+  .bar { height: 6px; border-radius: 4px; background: var(--panel-2); overflow: hidden; margin-top: 4px; }
+  .bar > span { display: block; height: 100%; background: var(--win); }
+  footer { color: var(--muted); font-size: 12px; margin-top: 26px; }
+  code { background: var(--panel-2); padding: 1px 6px; border-radius: 5px; font-size: 12px; }
+  .err { color: var(--lose); }
+</style>
+</head>
+<body>
+  <h1>Content Retro Loop</h1>
+  <p class="sub">
+    Measure &rarr; learn &rarr; update defaults. All figures below are
+    <strong>fictional demo data</strong> from <code>fixtures/</code>.
+  </p>
+
+  <div class="kpis" id="kpis"></div>
+
+  <div class="grid">
+    <div class="panel" style="grid-column: 1 / -1;">
+      <h2>Winners vs Losers (graded pieces)</h2>
+      <table id="content-table">
+        <thead>
+          <tr>
+            <th>Grade</th><th>Title</th><th>Site</th><th>Persona</th>
+            <th>Words</th><th>Day</th>
+            <th class="num">Pos</th><th class="num">CTR</th><th class="num">Time</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div class="panel">
+      <h2>Learned Defaults</h2>
+      <div id="defaults"></div>
+    </div>
+
+    <div class="panel">
+      <h2>Guardrails</h2>
+      <div id="guardrails"></div>
+      <h2 style="margin-top:18px;">Quality rules that correlate with winners</h2>
+      <div id="correlations"></div>
+    </div>
+  </div>
+
+  <footer>
+    Thresholds — winner: position &le; 5, CTR &ge; 5%, time on page &ge; 90s.
+    Pattern accepted only when n &ge; 5, delta &ge; 15%, and Welch p &lt; 0.05.
+    Correlation is not causation.
+  </footer>
+
+<script>
+const WIN = { position: 5, ctr: 0.05, time: 90 };
+
+function gradeOf(e) {
+  const p = e.performance_30d;
+  if (!p) return "ungraded";
+  const pos = p.gsc && p.gsc.position;
+  const ctr = (p.gsc && p.gsc.ctr) || 0;
+  const dur = (p.ga4 && p.ga4.avg_session_duration) || 0;
+  if (pos != null && pos <= WIN.position && ctr >= WIN.ctr && dur >= WIN.time) return "winner";
+  if ((pos == null || pos > 15) && ctr < 0.02 && dur < 45) return "underperformer";
+  return "average";
+}
+
+function bucket(wc) {
+  if (!wc) return "—";
+  if (wc < 800) return "short";
+  if (wc <= 1600) return "mid";
+  return "long";
+}
+const DOW = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+function dayOf(e) {
+  if (!e.published_at) return "—";
+  const d = new Date(e.published_at);
+  return DOW[d.getUTCDay()];
+}
+
+function badge(g) {
+  const map = { winner: "win", average: "avg", underperformer: "lose", ungraded: "" };
+  const label = { winner: "Winner", average: "Average", underperformer: "Loser", ungraded: "Pending" };
+  return `<span class="badge ${map[g]}">${label[g]}</span>`;
+}
+
+function flags(d) {
+  let s = "";
+  if (d.seasonal_flag) s += ' <span class="flag seasonal">SEASONAL?</span>';
+  if (d.drift_flag) s += ' <span class="flag drift">DRIFT-HALT</span>';
+  return s;
+}
+
+function statLine(d) {
+  return `<span class="stat">+${d.delta_pct}% &nbsp; `
+    + `<b>[CI ${Math.round(d.ci_low)}%&ndash;${Math.round(d.ci_high)}%]</b> &nbsp; `
+    + `p=${d.p_value} &nbsp; n=${d.n}</span>`;
+}
+
+async function load() {
+  let log, defaults;
+  try {
+    log = await (await fetch("../fixtures/content_log.json")).json();
+    defaults = await (await fetch("../fixtures/harness_defaults.example.json")).json();
+  } catch (err) {
+    document.getElementById("kpis").innerHTML =
+      '<div class="err">Could not load fixtures. Serve the repo root over HTTP '
+      + '(e.g. <code>python -m http.server</code>) and open '
+      + '<code>/dashboard/</code>.</div>';
+    return;
+  }
+
+  // KPIs
+  const counts = { winner: 0, average: 0, underperformer: 0, ungraded: 0 };
+  log.forEach(e => counts[gradeOf(e)]++);
+  document.getElementById("kpis").innerHTML = `
+    <div class="kpi"><div class="n">${log.length}</div><div class="l">Pieces</div></div>
+    <div class="kpi win"><div class="n">${counts.winner}</div><div class="l">Winners</div></div>
+    <div class="kpi avg"><div class="n">${counts.average}</div><div class="l">Average</div></div>
+    <div class="kpi lose"><div class="n">${counts.underperformer}</div><div class="l">Underperformers</div></div>
+  `;
+
+  // Content table (winners first, then average, then losers)
+  const order = { winner: 0, average: 1, underperformer: 2, ungraded: 3 };
+  const rows = log.slice().sort((a, b) => order[gradeOf(a)] - order[gradeOf(b)]);
+  const tbody = document.querySelector("#content-table tbody");
+  tbody.innerHTML = rows.map(e => {
+    const g = gradeOf(e);
+    const p = e.performance_30d || {};
+    const gsc = p.gsc || {}, ga4 = p.ga4 || {};
+    return `<tr>
+      <td>${badge(g)}</td>
+      <td>${e.title || e.keyword}</td>
+      <td><code>${e.site}</code></td>
+      <td>${e.persona || "—"}</td>
+      <td>${e.word_count || "—"} <span class="stat">(${bucket(e.word_count)})</span></td>
+      <td>${dayOf(e)}</td>
+      <td class="num">${gsc.position != null ? gsc.position : "—"}</td>
+      <td class="num">${gsc.ctr != null ? (gsc.ctr*100).toFixed(1)+"%" : "—"}</td>
+      <td class="num">${ga4.avg_session_duration != null ? ga4.avg_session_duration+"s" : "—"}</td>
+    </tr>`;
+  }).join("");
+
+  // Learned defaults panel
+  const pats = defaults.patterns || {};
+  let html = "";
+  if (pats.best_persona_by_site) {
+    for (const [site, d] of Object.entries(pats.best_persona_by_site)) {
+      html += `<div class="default-row">
+        <div class="k">Best persona — ${site}</div>
+        <div class="v">${d.persona}${flags(d)}</div>
+        ${statLine(d)}
+      </div>`;
+    }
+  }
+  if (pats.best_word_count) {
+    const d = pats.best_word_count;
+    html += `<div class="default-row">
+      <div class="k">Best word-count bucket</div>
+      <div class="v">${d.bucket}${flags(d)}</div>
+      ${statLine(d)}
+    </div>`;
+  }
+  if (pats.best_publish_day) {
+    const d = pats.best_publish_day;
+    html += `<div class="default-row">
+      <div class="k">Best publish day</div>
+      <div class="v">${d.day}${flags(d)}</div>
+      ${statLine(d)}
+    </div>`;
+  }
+  if (!html) html = '<div class="stat">No pattern cleared all guardrails.</div>';
+  document.getElementById("defaults").innerHTML = html;
+
+  // Guardrails (drift + seasonal warnings)
+  const g = [];
+  (defaults.drift_alerts || []).forEach(a => g.push(`<div class="warn drift">${a}</div>`));
+  const scan = (d, name) => {
+    if (d.seasonal_flag) g.push(`<div class="warn">Seasonal: <b>${name}</b> — supporting data clusters in a &le;14-day window; may not be durable.</div>`);
+    if (d.drift_flag) g.push(`<div class="warn drift">Drift halt: <b>${name}</b> — value moved &gt;20% off baseline in one update.</div>`);
+  };
+  if (pats.best_persona_by_site)
+    for (const [site, d] of Object.entries(pats.best_persona_by_site)) scan(d, "persona/" + site);
+  if (pats.best_word_count) scan(pats.best_word_count, "word count");
+  if (pats.best_publish_day) scan(pats.best_publish_day, "publish day");
+  document.getElementById("guardrails").innerHTML =
+    g.length ? g.join("") : '<div class="ok">No drift or seasonal warnings. Defaults are stable.</div>';
+
+  // Quality-rule correlations
+  const corr = defaults.quality_rule_correlations || {};
+  const entries = Object.entries(corr).sort((a, b) => b[1].delta_pct - a[1].delta_pct);
+  const maxDelta = entries.length ? entries[0][1].delta_pct : 1;
+  document.getElementById("correlations").innerHTML = entries.length
+    ? entries.map(([rule, d]) => `
+        <div class="default-row">
+          <div class="k">${rule.replace(/_/g, " ")}</div>
+          <div class="stat">winners avg <b>${d.winner_avg}</b> vs losers <b>${d.loser_avg}</b>
+            &nbsp; (<b>+${d.delta_pct}%</b>, n=${d.n_winners}w/${d.n_losers}l)</div>
+          <div class="bar"><span style="width:${Math.round(d.delta_pct / maxDelta * 100)}%"></span></div>
+        </div>`).join("")
+    : '<div class="stat">Not enough graded pieces to correlate quality rules yet.</div>';
+}
+
+load();
+</script>
+</body>
+</html>
